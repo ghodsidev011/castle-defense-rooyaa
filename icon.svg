@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E7FA8"/>
+      <stop offset="1" stop-color="#1D4E66"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AD584"/>
+      <stop offset="1" stop-color="#5FA35E"/>
+    </linearGradient>
+  </defs>
+  <rect width="432" height="432" rx="92" fill="url(#bg)"/>
+  <circle cx="330" cy="96" r="38" fill="#FFE08A" opacity="0.95"/>
+  <path d="M0 320 Q110 270 216 305 T432 295 L432 432 L0 432 Z" fill="url(#grass)"/>
+  <!-- left tower -->
+  <rect x="96" y="190" width="66" height="190" rx="8" fill="#E3DCCB"/>
+  <rect x="150" y="190" width="12" height="190" fill="#C9C1AC"/>
+  <polygon points="84,196 129,112 174,196" fill="#D9614A"/>
+  <rect x="126" y="70" width="6" height="50" fill="#7A5A3E"/>
+  <polygon points="132,72 168,82 132,94" fill="#F4B942"/>
+  <!-- right tower -->
+  <rect x="270" y="190" width="66" height="190" rx="8" fill="#E3DCCB"/>
+  <rect x="324" y="190" width="12" height="190" fill="#C9C1AC"/>
+  <polygon points="258,196 303,112 348,196" fill="#D9614A"/>
+  <rect x="300" y="70" width="6" height="50" fill="#7A5A3E"/>
+  <polygon points="306,72 342,82 306,94" fill="#F4B942"/>
+  <!-- center wall -->
+  <rect x="140" y="252" width="152" height="128" fill="#D9D2C0"/>
+  <rect x="140" y="252" width="152" height="14" fill="#C4BCA8"/>
+  <rect x="140" y="232" width="28" height="24" fill="#D9D2C0"/>
+  <rect x="187" y="232" width="28" height="24" fill="#D9D2C0"/>
+  <rect x="234" y="232" width="28" height="24" fill="#D9D2C0"/>
+  <rect x="281" y="232" width="24" height="24" fill="#D9D2C0"/>
+  <!-- gate -->
+  <path d="M188 380 L188 318 A28 28 0 0 1 244 318 L244 380 Z" fill="#6B4A32"/>
+  <path d="M196 380 L196 320 A20 20 0 0 1 236 320 L236 380 Z" fill="#8A6444"/>
+  <!-- emblem -->
+  <circle cx="216" cy="276" r="17" fill="#F4B942"/>
+  <path d="M208 284 L208 270 L213 264 L216 270 L219 264 L224 270 L224 284 Z" fill="#7A5A3E"/>
+  <!-- window -->
+  <rect x="119" y="226" width="14" height="26" rx="7" fill="#5C7382"/>
+  <rect x="299" y="226" width="14" height="26" rx="7" fill="#5C7382"/>
+</svg>
