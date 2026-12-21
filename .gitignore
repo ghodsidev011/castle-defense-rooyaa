@@ -1,0 +1,11 @@
+# Godot import cache and editor data
+.godot/
+*.translation
+
+# Build output
+build/
+dist/
+*.idsig
+
+# Local editor files
+.DS_Store
